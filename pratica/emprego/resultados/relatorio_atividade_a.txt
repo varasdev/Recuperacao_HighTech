@@ -1,0 +1,8 @@
+ATIVIDADE A — EMPREGO E TECNOLOGIA NO BRASIL
+AVISO: base inteiramente simulada para fins didáticos; não representa estatística oficial.
+O arquivo contém 15 ocupações válidas em 5 setores.
+Maior média observada nesta amostra: Comércio (60.3/100; média).
+A classificação usa faixas didáticas: baixa (0–33), média (acima de 33 até 66) e alta (acima de 66).
+Interpretação: os valores permitem praticar agrupamento e visualização, mas não medem risco real de desemprego. Exposição de tarefas à tecnologia não equivale automaticamente à eliminação de ocupações.
+Referências teóricas para contextualização: IBGE (estatísticas de trabalho e ocupação); IPEA (estudos sobre automação e mercado de trabalho); OIT (efeitos de tecnologias sobre tarefas e empregos); World Economic Forum (tendências de competências e trabalho).
+Consulte as referências indicadas no README; os resultados deste exercício não foram extraídos dessas instituições.

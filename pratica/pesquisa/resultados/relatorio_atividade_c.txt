@@ -1,0 +1,10 @@
+ATIVIDADE C — PESQUISA DE MERCADO E COMPETITIVIDADE
+AVISO: ofertas e avaliações são dados simulados para fins didáticos.
+Foram analisadas 15 ofertas, 5 produtos e 3 categorias.
+Preço médio geral: R$ 375.90. Menor oferta: Mouse Delta / Loja Central (R$ 99.90); maior: Monitor Epsilon / Loja Digital (R$ 999.90).
+Oportunidade didática: ofertas abaixo da média do mesmo produto com avaliação igual ou superior à média da categoria.
+Foram encontradas 3 ofertas nessa condição.
+Avaliações representam qualidade percebida pelos consumidores, não qualidade técnica comprovada; número de avaliações e viés de seleção também influenciam a leitura.
+Limitações: amostra pequena, simulada, não representativa e sem validação de preço, disponibilidade, frete ou data.
+Não foi realizada coleta automática na internet. Em pesquisa futura, devem ser respeitados os termos de uso de cada site, a legislação aplicável e o robots.txt; este último orienta crawlers, mas não substitui autorização nem os termos do serviço.
+As oportunidades são hipóteses para investigação comercial, não recomendações conclusivas.

@@ -1,0 +1,8 @@
+ATIVIDADE B — MARKETING DIGITAL E BUSINESS
+AVISO: dados simulados, sem relação com campanhas reais.
+Foram analisados 7 canais; 1 valores ausentes foram tratados como zero.
+CTR = cliques/impressões; CPC = investimento/cliques; CPA = investimento/conversões; taxa de conversão = conversões/cliques; ROAS = receita/investimento; ROI = (receita-investimento)/investimento.
+Divisões por zero ou denominadores ausentes retornam zero para evitar infinito/erro; isso significa ausência de taxa calculável, não desempenho necessariamente nulo.
+Canal com maior ROAS: E-mail (15.00).
+Recomendação: Priorizar testes graduais nos canais com ROAS acima de 1: E-mail, Busca paga, Afiliados, Conteudo, Redes sociais. A ordem considera ROAS e ROI; validar volume, margem, atribuição e sazonalidade antes de mover verba.
+A recomendação é apenas didática: ROAS não substitui margem de contribuição nem análise de incrementabilidade.

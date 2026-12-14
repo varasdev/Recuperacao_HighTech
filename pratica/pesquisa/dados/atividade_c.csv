@@ -1,0 +1,16 @@
+produto,marca,categoria,loja,preco,avaliacao,quantidade_avaliacoes
+Fone Bluetooth Alpha,SomMax,Audio,Loja Aurora,199.90,4.6,420
+Fone Bluetooth Alpha,AudioSul,Audio,Loja Central,179.90,4.4,310
+Fone Bluetooth Alpha,Wave,Audio,Loja Digital,229.90,4.7,180
+Caixa de Som Beta,SomMax,Audio,Loja Aurora,349.90,4.5,205
+Caixa de Som Beta,Wave,Audio,Loja Central,319.90,4.3,160
+Caixa de Som Beta,AudioSul,Audio,Loja Digital,399.90,4.8,95
+Teclado Mecânico Gamma,KeyPro,Perifericos,Loja Aurora,289.90,4.7,510
+Teclado Mecânico Gamma,TypeX,Perifericos,Loja Central,249.90,4.5,380
+Teclado Mecânico Gamma,KeyPro,Perifericos,Loja Digital,329.90,4.8,120
+Mouse Delta,Click,Perifericos,Loja Aurora,119.90,4.2,230
+Mouse Delta,Move,Perifericos,Loja Central,99.90,4.1,310
+Mouse Delta,Click,Perifericos,Loja Digital,139.90,,
+Monitor Epsilon,Visio,Monitores,Loja Aurora,899.90,4.6,175
+Monitor Epsilon,Pixel,Monitores,Loja Central,829.90,4.4,260
+Monitor Epsilon,Visio,Monitores,Loja Digital,999.90,,80

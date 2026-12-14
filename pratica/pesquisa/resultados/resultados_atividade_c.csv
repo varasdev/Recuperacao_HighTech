@@ -1,0 +1,16 @@
+﻿produto,marca,categoria,loja,preco,avaliacao,quantidade_avaliacoes,preco_minimo_produto,preco_medio_produto,preco_maximo_produto,preco_medio_categoria,avaliacao_media_categoria,diferenca_para_media_produto,posicao_preco_produto,oportunidade_comercial,avaliacao_interpretacao
+Fone Bluetooth Alpha,SomMax,Audio,Loja Aurora,199.9,4.6,420.0,179.9,203.23333333333335,229.9,279.90000000000003,4.55,-3.333333333333343,Na faixa média,True,Qualidade percebida (avaliação); não é medida técnica comprovada
+Fone Bluetooth Alpha,AudioSul,Audio,Loja Central,179.9,4.4,310.0,179.9,203.23333333333335,229.9,279.90000000000003,4.55,-23.333333333333343,Mais barato,False,Qualidade percebida (avaliação); não é medida técnica comprovada
+Fone Bluetooth Alpha,Wave,Audio,Loja Digital,229.9,4.7,180.0,179.9,203.23333333333335,229.9,279.90000000000003,4.55,26.666666666666657,Mais caro,False,Qualidade percebida (avaliação); não é medida técnica comprovada
+Caixa de Som Beta,SomMax,Audio,Loja Aurora,349.9,4.5,205.0,319.9,356.5666666666666,399.9,279.90000000000003,4.55,-6.666666666666629,Na faixa média,False,Qualidade percebida (avaliação); não é medida técnica comprovada
+Caixa de Som Beta,Wave,Audio,Loja Central,319.9,4.3,160.0,319.9,356.5666666666666,399.9,279.90000000000003,4.55,-36.66666666666663,Mais barato,False,Qualidade percebida (avaliação); não é medida técnica comprovada
+Caixa de Som Beta,AudioSul,Audio,Loja Digital,399.9,4.8,95.0,319.9,356.5666666666666,399.9,279.90000000000003,4.55,43.33333333333337,Mais caro,False,Qualidade percebida (avaliação); não é medida técnica comprovada
+Teclado Mecânico Gamma,KeyPro,Perifericos,Loja Aurora,289.9,4.7,510.0,249.9,289.9,329.9,204.89999999999998,4.46,0.0,Na faixa média,False,Qualidade percebida (avaliação); não é medida técnica comprovada
+Teclado Mecânico Gamma,TypeX,Perifericos,Loja Central,249.9,4.5,380.0,249.9,289.9,329.9,204.89999999999998,4.46,-39.99999999999997,Mais barato,True,Qualidade percebida (avaliação); não é medida técnica comprovada
+Teclado Mecânico Gamma,KeyPro,Perifericos,Loja Digital,329.9,4.8,120.0,249.9,289.9,329.9,204.89999999999998,4.46,40.0,Mais caro,False,Qualidade percebida (avaliação); não é medida técnica comprovada
+Mouse Delta,Click,Perifericos,Loja Aurora,119.9,4.2,230.0,99.9,119.90000000000002,139.9,204.89999999999998,4.46,-1.4210854715202004e-14,Na faixa média,False,Qualidade percebida (avaliação); não é medida técnica comprovada
+Mouse Delta,Move,Perifericos,Loja Central,99.9,4.1,310.0,99.9,119.90000000000002,139.9,204.89999999999998,4.46,-20.000000000000014,Mais barato,False,Qualidade percebida (avaliação); não é medida técnica comprovada
+Mouse Delta,Click,Perifericos,Loja Digital,139.9,,,99.9,119.90000000000002,139.9,204.89999999999998,4.46,19.999999999999986,Mais caro,False,Qualidade percebida (avaliação); não é medida técnica comprovada
+Monitor Epsilon,Visio,Monitores,Loja Aurora,899.9,4.6,175.0,829.9,909.9,999.9,909.9,4.5,-10.0,Na faixa média,True,Qualidade percebida (avaliação); não é medida técnica comprovada
+Monitor Epsilon,Pixel,Monitores,Loja Central,829.9,4.4,260.0,829.9,909.9,999.9,909.9,4.5,-80.0,Mais barato,False,Qualidade percebida (avaliação); não é medida técnica comprovada
+Monitor Epsilon,Visio,Monitores,Loja Digital,999.9,,80.0,829.9,909.9,999.9,909.9,4.5,90.0,Mais caro,False,Qualidade percebida (avaliação); não é medida técnica comprovada
